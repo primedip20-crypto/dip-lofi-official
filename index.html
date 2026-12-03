@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090912">
+<title>DIP LOFI OFFICIAL</title>
+<meta name="description" content="Dip Lofi Official — feel the music, feel the vibe.">
+<style>
+:root{--bg:#090912;--panel:#131321;--panel2:#19192a;--text:#f6f3ff;--muted:#aaa7bd;--accent:#b78cff;--line:#29283d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#282044 0,transparent 34%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#090912df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:1.6px;font-size:19px}.brand span{color:var(--accent)}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{font-size:13px;color:var(--muted)}nav a:hover{color:white}
+.hero{padding:74px 0 55px;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.02;margin:15px 0}.hero p{color:var(--muted);line-height:1.8;max-width:530px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-block;padding:12px 19px;border-radius:999px;background:var(--accent);color:#160d24;font-weight:800;font-size:13px}.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+.art{min-height:300px;border-radius:26px;border:1px solid #3a3154;background:linear-gradient(145deg,#30234b,#151525 65%,#0d0d18);display:grid;place-items:center;position:relative;overflow:hidden}
+.moon{width:155px;height:155px;border-radius:50%;background:linear-gradient(135deg,#f2d9ff,#9a74d6);box-shadow:0 0 80px #a77be988}
+.art:before,.art:after{content:"";position:absolute;width:230px;height:1px;background:#c7a7ff55;transform:rotate(-35deg)}.art:after{transform:rotate(35deg)}
+.art-label{position:absolute;bottom:22px;left:24px;font-size:11px;letter-spacing:3px;color:#d8c9f6}
+section{padding:34px 0 46px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:20px}h2{font-size:27px;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:19px;min-height:145px}
+.card .icon{font-size:24px}.card h3{margin:13px 0 6px;font-size:17px}.card p{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 14px}.small-link{color:var(--accent);font-weight:750;font-size:13px}
+.note{background:#171426;border:1px solid #392e51;padding:15px 17px;border-radius:14px;color:#c9c0dc;font-size:13px;line-height:1.7}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:700px){.nav{height:auto;min-height:66px;align-items:flex-start;padding:17px 0;flex-direction:column}nav{gap:14px}.hero{grid-template-columns:1fr;padding-top:48px}.art{min-height:220px}.grid{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">DIP <span>LOFI</span> OFFICIAL</a>
+  <nav><a href="#home">HOME</a><a href="#music">MUSIC</a><a href="#videos">VIDEOS</a><a href="#gallery">GALLERY</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="hero" id="home">
+    <div><div class="eyebrow">Feel the music • Feel the vibe</div>
+      <h1>Your world.<br><span style="color:var(--accent)">Your vibe.</span></h1>
+      <p>Welcome to Dip Lofi Official — your place for relaxing sounds, favourite videos and visual moments. Put on your headphones and enjoy.</p>
+      <div class="actions"><a class="btn" href="#music">Explore Music</a><a class="btn alt" href="#videos">Watch Videos</a></div>
+    </div>
+    <div class="art" aria-label="Abstract purple moon artwork"><div class="moon"></div><div class="art-label">DIP LOFI • OFFICIAL</div></div>
+  </section>
+
+  <section id="music">
+    <div class="section-head"><div><h2>♫ Music</h2><p>Listen to the latest tracks.</p></div></div>
+    <div class="grid">
+      <article class="card"><div class="icon">🎧</div><h3>My Lofi Playlist</h3><p>Add your Spotify, SoundCloud or other supported music link here.</p><a class="small-link" href="https://open.spotify.com/" target="_blank" rel="noopener">ADD / OPEN MUSIC LINK ↗</a></article>
+      <article class="card"><div class="icon">🌙</div><h3>Chill Vibes</h3><p>Replace this card with the title and link of your next track.</p><a class="small-link" href="https://soundcloud.com/" target="_blank" rel="noopener">ADD / OPEN MUSIC LINK ↗</a></article>
+      <article class="card"><div class="icon">💜</div><h3>Favourite Songs</h3><p>Share your favourite music with visitors.</p><a class="small-link" href="https://music.youtube.com/" target="_blank" rel="noopener">ADD / OPEN MUSIC LINK ↗</a></article>
+    </div>
+  </section>
+
+  <section id="videos">
+    <div class="section-head"><div><h2>▶ Videos</h2><p>Watch videos from your channel.</p></div></div>
+    <div class="grid">
+      <article class="card"><div class="icon">📺</div><h3>Latest Video</h3><p>Replace this link with your YouTube video URL.</p><a class="small-link" href="https://www.youtube.com/" target="_blank" rel="noopener">ADD / OPEN VIDEO LINK ↗</a></article>
+      <article class="card"><div class="icon">✨</div><h3>More Videos</h3><p>Add another video, mix or music visualizer.</p><a class="small-link" href="https://www.youtube.com/" target="_blank" rel="noopener">ADD / OPEN VIDEO LINK ↗</a></article>
+      <article class="card"><div class="icon">🎬</div><h3>My Channel</h3><p>Visit the YouTube channel and explore all uploads.</p><a class="small-link" href="https://youtube.com/@tbmdipvai" target="_blank" rel="noopener">VISIT CHANNEL ↗</a></article>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="section-head"><div><h2>▧ Gallery</h2><p>Photo collections and artwork.</p></div></div>
+    <div class="grid">
+      <article class="card"><div class="icon">🖼️</div><h3>My Photos</h3><p>Put a public Google Photos, Instagram or image link here.</p><a class="small-link" href="https://photos.google.com/" target="_blank" rel="noopener">ADD / OPEN PHOTO LINK ↗</a></article>
+      <article class="card"><div class="icon">🌌</div><h3>Lofi Artwork</h3><p>Share your favourite artwork collection.</p><a class="small-link" href="#gallery">ADD PHOTO LINK ↗</a></article>
+      <article class="card"><div class="icon">📸</div><h3>More Moments</h3><p>Add more gallery links whenever you want.</p><a class="small-link" href="#gallery">ADD PHOTO LINK ↗</a></article>
+    </div>
+  </section>
+  <div class="note"><strong>Website owner:</strong> To change the sample links, edit the <code>index.html</code> file and replace each sample URL with your own public link. Keep only content you own or have permission to share.</div>
+</main>
+<footer><div class="wrap">© 2026 DIP LOFI OFFICIAL • Made with music &amp; love</div></footer>
+</body></html>
